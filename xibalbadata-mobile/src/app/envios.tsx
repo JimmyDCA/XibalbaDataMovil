@@ -87,7 +87,7 @@ export default function Envios() {
                 {enviando ? 'Enviando…' : conectado ? 'Enviar ahora' : 'Sin señal · Intentar de todos modos'}
               </Text>
             </Pressable>
-          ) : null
+          ) : undefined
         }
         ListEmptyComponent={
           <View style={styles.vacio}>
